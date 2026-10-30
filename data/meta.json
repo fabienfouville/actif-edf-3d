@@ -1,5 +1,5 @@
 {
- "genere": "2026-10-22T19:47:09Z",
+ "genere": "2026-10-30T12:54:15Z",
  "mode": "reel",
  "mois": [
   "2025-09",
@@ -21,7 +21,7 @@
   "mix": {
    "ok": true,
    "source": "eco2mix",
-   "heures": 91
+   "heures": 85
   },
   "prix": {
    "ok": true,
@@ -31,14 +31,15 @@
   "units": {
    "ok": true,
    "source": "entsoe",
-   "groupes": 101,
-   "groupes_publies": 159
+   "groupes": 100,
+   "groupes_publies": 152
   }
  },
  "rte_non_apparies": [
   "BESS AFD7 BARBAN SAUCATS 1",
   "CERNAY",
-  "CLAUD1TB"
+  "PARC SOLAIRE CHAMPVERT CHAMPS GUERIN",
+  "SALEUX"
  ],
  "licences": {
   "eco2mix": "RTE éCO2mix via ODRÉ, Licence Ouverte Etalab 2.0",
